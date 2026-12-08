@@ -1,0 +1,4 @@
+git submodule add https://github.com/MojoLauncher/MojoLauncher.git engine/mojolauncher
+git add .gitmodules engine/mojolauncher
+git commit -m "Add MojoLauncher engine submodule"
+git push
