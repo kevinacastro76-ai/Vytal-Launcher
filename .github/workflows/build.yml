@@ -1,3 +1,4 @@
+
 name: Build Vytal Client
 
 on:
@@ -62,4 +63,3 @@ jobs:
             **/build/outputs/apk/**/*.apk
           if-no-files-found: error
           retention-days: 14
-          
